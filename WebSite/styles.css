@@ -23,12 +23,27 @@ body {
 }
 
 .container {
+    position: relative;
     max-width: 1400px;
     margin: 0 auto;
     background: white;
     border-radius: 12px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
     overflow: hidden;
+}
+
+.container::after {
+    content: "Soccer Graph";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(26, 71, 42, 0.12);
+    font-size: clamp(2rem, 8vw, 7rem);
+    font-weight: 700;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 3;
 }
 
 .toolbar {
