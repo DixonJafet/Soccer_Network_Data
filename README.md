@@ -6,6 +6,10 @@
 
 ---
 
+## 🎥 Project Video
+
+[Watch the Soccer Network Data project video](https://www.youtube.com/watch?v=wHo_gl8v234)
+
 ## 🧩 Overview
 
 Soccer Network Data combines match event data, team passing networks, and an interactive timeline to explore how games unfold. Select a match, jump between key moments, and compare both teams' network visualizations.
