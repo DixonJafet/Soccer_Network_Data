@@ -49,6 +49,6 @@ Soccer Network Data combines match event data, team passing networks, and an int
 
 ## 🚀 Explore
 
-See the match timelines and passing networks in the live project:
+Check the google colab project:
 
-### [Open Soccer Network Data →](https://dixonjafet.github.io/Soccer_Network_Data/)
+[Google Colab](https://drive.google.com/file/d/1rKRKULAZm0plYJMXaGVFaoXbxg_VZ2Ik/view?usp=sharing)
